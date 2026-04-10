@@ -1,0 +1,277 @@
+{
+  "sucursalActual": {
+    "id": "centro",
+    "nombre": "Sucursal Centro",
+    "puntoRecogida": "Mostrador zapatería deportiva, planta baja"
+  },
+  "otrasSucursales": [
+    { "id": "norte", "nombre": "Sucursal Norte" },
+    { "id": "sur", "nombre": "Sucursal Sur" }
+  ],
+  "productos": [
+    {
+      "id": "1",
+      "name": "Nike Air Zoom Pegasus 41",
+      "category": "shoes",
+      "subcategoria": "running",
+      "marca": "Nike",
+      "color": "Negro antracita",
+      "usoRecomendado": "Running en calle y rodajes diarios; nuestra referencia principal para correr.",
+      "estilo": "Neutra, amortiguada",
+      "comodidad": "Alta, buena para kilometraje medio",
+      "precio": 134990,
+      "descripcionCorta": "Zapatilla de running versátil con buena amortiguación Zoom Air y upper transpirable.",
+      "pasillo": "Pasillo 1 — running",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "41": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "42": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } },
+        "45": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "no disponible", "sur": "no disponible" } }
+      }
+    },
+    {
+      "id": "2",
+      "name": "ASICS Gel-Cumulus 26",
+      "category": "shoes",
+      "subcategoria": "running",
+      "marca": "ASICS",
+      "color": "Azul índigo / blanco",
+      "usoRecomendado": "Running en asfalto; buena para quien busca estabilidad suave y buen gel trasero.",
+      "estilo": "Neutra, transición suave",
+      "comodidad": "Media-alta, firme pero amortiguada",
+      "precio": 119990,
+      "descripcionCorta": "Modelo clásico ASICS para corredores que priorizan comodidad en trote continuo.",
+      "pasillo": "Pasillo 1 — running",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en bodega" } },
+        "44": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "45": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en bodega" } }
+      }
+    },
+    {
+      "id": "3",
+      "name": "New Balance Fresh Foam 1080 v13",
+      "category": "shoes",
+      "subcategoria": "running",
+      "marca": "New Balance",
+      "color": "Gris claro",
+      "usoRecomendado": "Running largo y recuperación; ideal si buscas máxima comodidad en zapatilla de ruta.",
+      "estilo": "Neutra, máxima amortiguación",
+      "comodidad": "Muy alta",
+      "precio": 159990,
+      "descripcionCorta": "Fresh Foam generoso para quien quiere sensación plush en cada paso.",
+      "pasillo": "Pasillo 1 — running",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "42": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "44": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "45": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "no disponible", "sur": "no disponible" } }
+      }
+    },
+    {
+      "id": "4",
+      "name": "Adidas Dropset 3",
+      "category": "shoes",
+      "subcategoria": "training",
+      "marca": "Adidas",
+      "color": "Negro / blanco",
+      "usoRecomendado": "Entrenamiento funcional y gimnasio; suela estable para levantamiento ligero.",
+      "estilo": "Training, base ancha",
+      "comodidad": "Media, más bien firme y estable",
+      "precio": 109990,
+      "descripcionCorta": "Zapatilla pensada para HIIT y pesas con buen agarre en sala.",
+      "pasillo": "Pasillo 2 — training",
+      "stockPorTalla": {
+        "39": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "41": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "44": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } }
+      }
+    },
+    {
+      "id": "5",
+      "name": "Nike Metcon 9",
+      "category": "shoes",
+      "subcategoria": "training",
+      "marca": "Nike",
+      "color": "Gris humo / naranja",
+      "usoRecomendado": "Cross-training y WOD; referencia fuerte para entrenar duro en gimnasio.",
+      "estilo": "Training, talón firme para pesas",
+      "comodidad": "Media, prioriza soporte",
+      "precio": 144990,
+      "descripcionCorta": "Metcon con buen agarre lateral y estabilidad para sentadillas y cargas.",
+      "pasillo": "Pasillo 2 — training",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en bodega" } },
+        "42": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "45": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } }
+      }
+    },
+    {
+      "id": "6",
+      "name": "Reebok Nano X4",
+      "category": "shoes",
+      "subcategoria": "training",
+      "marca": "Reebok",
+      "color": "Verde bosque / negro",
+      "usoRecomendado": "Training mixto: cardio en máquina, pesas y algo de agilidad.",
+      "estilo": "Training todo terreno",
+      "comodidad": "Media-alta",
+      "precio": 124990,
+      "descripcionCorta": "Nano polivalente con upper flexible y buena tracción en suela.",
+      "pasillo": "Pasillo 2 — training",
+      "stockPorTalla": {
+        "39": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } }
+      }
+    },
+    {
+      "id": "7",
+      "name": "Adidas Samba OG",
+      "category": "shoes",
+      "subcategoria": "lifestyle",
+      "marca": "Adidas",
+      "color": "Negro / blanco / gum",
+      "usoRecomendado": "Uso diario urbano; combina con todo, especialmente en negro.",
+      "estilo": "Retro, perfil bajo",
+      "comodidad": "Media, más estilo que running",
+      "precio": 99990,
+      "descripcionCorta": "Clásico Samba en piel y ante con suela gum; ideal para el día a día.",
+      "pasillo": "Pasillo 3 — lifestyle",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "42": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "45": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } }
+      }
+    },
+    {
+      "id": "8",
+      "name": "New Balance 574 Core",
+      "category": "shoes",
+      "subcategoria": "lifestyle",
+      "marca": "New Balance",
+      "color": "Negro / gris",
+      "usoRecomendado": "Día a día cómodo; buena opción negra versátil si no quieres suela gum.",
+      "estilo": "Retro running look",
+      "comodidad": "Alta para caminar",
+      "precio": 89990,
+      "descripcionCorta": "574 icónica con entresuela ENCAP y look casual atemporal.",
+      "pasillo": "Pasillo 3 — lifestyle",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en bodega" } },
+        "45": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } }
+      }
+    },
+    {
+      "id": "9",
+      "name": "Nike Air Force 1 '07",
+      "category": "shoes",
+      "subcategoria": "lifestyle",
+      "marca": "Nike",
+      "color": "Blanco puro",
+      "usoRecomendado": "Look urbano y casual; blanca para outfit limpio.",
+      "estilo": "Basket clásica",
+      "comodidad": "Media, amplia en punta",
+      "precio": 114990,
+      "descripcionCorta": "AF1 en piel lisa; básico de armario que nunca pasa de moda.",
+      "pasillo": "Pasillo 3 — lifestyle",
+      "stockPorTalla": {
+        "39": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "43": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "44": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } }
+      }
+    },
+    {
+      "id": "10",
+      "name": "Puma Softride Enzo NXT",
+      "category": "shoes",
+      "subcategoria": "casual",
+      "marca": "Puma",
+      "color": "Negro total",
+      "usoRecomendado": "Caminar y día a día; muy cómoda si buscas negro discreto.",
+      "estilo": "Casual sport",
+      "comodidad": "Alta, planta suave",
+      "precio": 74990,
+      "descripcionCorta": "Softride para caminatas largas y uso urbano sin complicaciones.",
+      "pasillo": "Pasillo 4 — casual",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "41": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "45": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } }
+      }
+    },
+    {
+      "id": "11",
+      "name": "Converse Chuck 70 High",
+      "category": "shoes",
+      "subcategoria": "casual",
+      "marca": "Converse",
+      "color": "Negro lona",
+      "usoRecomendado": "Casual y salidas; estilo clásico caña alta.",
+      "estilo": "Lona vintage",
+      "comodidad": "Baja-media (suela delgada)",
+      "precio": 84990,
+      "descripcionCorta": "Chuck 70 con más amortiguación que el modelo clásico; look atemporal.",
+      "pasillo": "Pasillo 4 — casual",
+      "stockPorTalla": {
+        "39": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "41": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "no disponible" } },
+        "43": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "44": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en tienda" } }
+      }
+    },
+    {
+      "id": "12",
+      "name": "Skechers Go Walk 6",
+      "category": "shoes",
+      "subcategoria": "casual",
+      "marca": "Skechers",
+      "color": "Azul marino",
+      "usoRecomendado": "Máxima comodidad para caminar; nuestra primera sugerencia si priorizas confort.",
+      "estilo": "Slip-on ligero",
+      "comodidad": "Muy alta",
+      "precio": 69990,
+      "descripcionCorta": "Plantilla Air-Cooled Memory Foam y upper mesh muy liviano.",
+      "pasillo": "Pasillo 4 — casual",
+      "stockPorTalla": {
+        "40": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en bodega" } },
+        "41": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en bodega", "sur": "disponible en tienda" } },
+        "42": { "sucursalActual": "disponible en bodega", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "43": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "disponible en tienda", "sur": "disponible en tienda" } },
+        "44": { "sucursalActual": "disponible en tienda", "otrasSucursales": { "norte": "no disponible", "sur": "disponible en bodega" } },
+        "45": { "sucursalActual": "no disponible", "otrasSucursales": { "norte": "no disponible", "sur": "no disponible" } }
+      }
+    }
+  ]
+}
